@@ -24,7 +24,7 @@ public class BaseTest {
 
         driver.manage().window().maximize();
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-        driver.get("https://www.saucedemo.com/");
+        driver.get("https://www.saucedemo.com/"); // trigger test
     }
 
     @AfterMethod
