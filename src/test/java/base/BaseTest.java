@@ -22,7 +22,7 @@ public class BaseTest {
 
         driver = new ChromeDriver(options);
 
-        driver.manage().window().maximize();
+        driver.manage().window().maximize(); // poll test
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.get("https://www.saucedemo.com/"); // trigger test
     }
